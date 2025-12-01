@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO</title>
+</head>
+<style>
+    body{
+        font-family: sans-serif;
+    }
+    main{
+        position:absolute;
+        top:10%;
+        left:50%;
+        transform: translate(-50%, 0);
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    li{
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+        justify-content: flex-start;
+        align-items: center;
+
+    }
+    input[type = 'checkbox']
+    {
+        width:30px;
+        height:30px;
+        padding:0.5rem;
+        font-size: 1.2rem;
+        /* background-color: rgb(3, 165, 3); */
+        accent-color: rgb(3, 165, 3);
+    }
+    
+    input[type = 'checkbox']:after
+    {
+        width:30px;
+        height:30px;
+        padding:0.5rem;
+        font-size: 1.2rem;
+        accent-color: rgb(3, 165, 3);
+    }
+    input{
+        padding : 0.5rem 1rem;
+        border: 1.5px solid gray;
+    }
+    input:focus{
+        outline: none;
+        border: 1px solid rgb(7, 233, 7);
+    }
+    button{
+        padding : 0.5rem 1rem;
+        background-color: rgb(2, 157, 2);
+
+        border: none;
+        color: white;
+        border-radius: 0.3rem;
+        cursor: pointer;
+        transition: all 0.5s ease-in-out;
+    }
+    #add-btn{
+        background-color: rgb(2, 157, 2);
+        transition: all 0.5s ease-in-out;
+    }
+    #add-btn:hover{
+        background-color: green;
+
+    }
+    p{
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+    p small{
+        font-size: 0.7rem;
+        color: gray;
+        font-style: italic;
+    }
+    .del{
+        background-color: rgb(160, 5, 5);
+        transition: all 0.5s ease-in-out;
+        cursor: pointer;
+    }
+    .del:hover{
+        background-color: red;
+
+    }
+    .inputs{
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+</style>
+<body>
+    <main>
+        <section>
+            <form id="todo-form">
+                <div class="inputs">
+                    <input type="text" name="todo-input" id="todo-input">
+                    <textarea name="desc" id="todo-desc" cols="40" rows="20"></textarea>
+                </div>
+                <button type="submit" id="add-btn">add</button>
+            </form>
+        </section>
+        <section>
+            <h3>List of tasks</h3>
+            <ul id="todo-list">
+                <!-- inner HTML -->
+            </ul>
+        </section>
+    </main>
+    <script src="./app.js"></script>
+</body>
+</html>
